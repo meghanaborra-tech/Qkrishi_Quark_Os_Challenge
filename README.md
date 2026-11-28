@@ -1,0 +1,2 @@
+# Qkrishi_Quark_Os_Challenge
+Quantum Hardware Characterization and region Recommendation
